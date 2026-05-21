@@ -15,12 +15,12 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <jdk.version>1.8</jdk.version>
-        <junit.version>4.11</junit.version>
+        <junit.version>4.13.1</junit.version>
         <!-- https://eclipse-ee4j.github.io/jersey.github.io/release-notes/2.26.html   -->
         <jersey.version>2.30</jersey.version>
         <jersey.inject.version>2.28</jersey.inject.version>
         <jersey.guava.version>2.26-b03</jersey.guava.version><!-- ,  2.22.1     -->
-        <jackson.version>2.11.0</jackson.version>   <!--   2.6.3   -->
+        <jackson.version>2.18.6</jackson.version>   <!--   2.6.3   -->
         <grizzly.version>2.4.4</grizzly.version>  <!-- 2.3.22  -->
         <!--
         This Jackson version has runtime class conflicts/problems.
@@ -34,7 +34,7 @@
         <!-- This one works with IntelliJ/Jetty/Windows. -->
 <!--        <groovyVersion>2.5.0</groovyVersion>-->
         <!-- This one is more compatible with Windows and Linux -->
-        <groovyVersion>2.4.13</groovyVersion>
+        <groovyVersion>2.4.21</groovyVersion>
         <!--<groovyVersion>2.4.5</groovyVersion>-->
         <!--<groovyVersion>2.1.1</groovyVersion>-->
         <gwtVersion>2.8.2</gwtVersion>    <!-- 2.7.0 -->
@@ -51,11 +51,11 @@
         <maven-war-plugin.version>2.4</maven-war-plugin.version>
         <nexus-staging-maven-plugin.version>1.6.2</nexus-staging-maven-plugin.version>
         <tomcat7-maven-plugin.version>2.2</tomcat7-maven-plugin.version>
-        <axis2-version>1.5.4</axis2-version>
+        <axis2-version>2.0.0</axis2-version>
         <!--<axis2-version>1.7.9</axis2-version>-->
 
         <hapi.version>2.5</hapi.version>
-        <spring_version>4.3.6.RELEASE</spring_version>
+        <spring_version>6.1.21</spring_version>
         <thymeleaf-version>3.0.2.RELEASE</thymeleaf-version>
         <lucene-version>5.5.5</lucene-version>
         <!--<lucene-version>6.6.0</lucene-version>-->
@@ -359,7 +359,7 @@
             <dependency>
                 <groupId>org.opensaml</groupId>
                 <artifactId>opensaml</artifactId>
-                <version>2.5.3</version>
+                <version>2.6.5</version>
             </dependency>
 
             <dependency>
@@ -417,7 +417,7 @@
             <dependency>
                 <groupId>com.google.code.gson</groupId>
                 <artifactId>gson</artifactId>
-                <version>2.3.1</version>
+                <version>2.8.9</version>
             </dependency>
             <dependency>
                 <groupId>commons-codec</groupId>
@@ -603,12 +603,12 @@
             <dependency>
                 <groupId>commons-lang</groupId>
                 <artifactId>commons-lang</artifactId>
-                <version>2.3</version>
+                <version>2.6</version>
             </dependency>
             <dependency>
                 <groupId>org.apache.commons</groupId>
                 <artifactId>commons-lang3</artifactId>
-                <version>3.5</version>
+                <version>3.18.0</version>
             </dependency>
             <!-- GWT dependencies -->
             <dependency>
@@ -687,7 +687,7 @@
             <dependency>
                 <groupId>org.apache.xmlbeans</groupId>
                 <artifactId>xmlbeans</artifactId>
-                <version>2.4.0</version>
+                <version>3.0.0</version>
             </dependency>
 
             <dependency>
@@ -778,7 +778,7 @@
             <dependency>
                 <groupId>org.apache.httpcomponents</groupId>
                 <artifactId>httpclient</artifactId>
-                <version>4.5.2</version>
+                <version>4.5.13</version>
             </dependency>
             <dependency>
                 <groupId>org.apache.httpcomponents</groupId>
@@ -788,7 +788,7 @@
             <dependency>
                 <groupId>org.apache.commons</groupId>
                 <artifactId>commons-collections4</artifactId>
-                <version>4.0</version>
+                <version>4.1</version>
             </dependency>
             <dependency>
                 <groupId>gov.nist.toolkit</groupId>
